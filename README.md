@@ -6,7 +6,7 @@ Interactive fruit slicing with live boolean cuts and layered procedural interior
 
 A cutter shape (sphere, cube, cone, torus or pyramid) carves a fruit live, with no mesh rebuilding. Five fruits share one mesh and one cut: watermelon, orange, kiwi, pomegranate and strawberry. Runs on phones too.
 
-**Demo:** [Live demo scenes]()
+**Demo:** [Live demo scenes](https://berkyesildurak.com/experiments)
 
 ## Technical notes
 
