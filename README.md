@@ -1,6 +1,6 @@
 ﻿# Real-Time Boolean Cutting
 
-![Real-Time Boolean Cutting](docs/thumbnail.png)
+[![Real-Time Boolean Cutting](docs/thumbnail.png)](https://berkyesildurak.com/experiments/boolean-cutting)
 
 Interactive fruit slicing with live boolean cuts and layered procedural interiors.
 
