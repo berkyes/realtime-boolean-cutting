@@ -30,7 +30,9 @@ const TONE = {
 const GROUND_BASE = 8, GROUND_SCALE = 10, GROUND_SIZE = GROUND_BASE * GROUND_SCALE; // 80 m plane, tiles keep their size
 
 // ------------------------------------------------------------------ renderer / scene (same setup as Cloth_Sim)
-const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+// MSAA: off on phones (it costs a phone's GPU much), on elsewhere; ?aa=1 / ?aa=0 forces it
+const MSAA = params.has('aa') ? params.get('aa') !== '0' : !isPhone;
+const renderer = new THREE.WebGLRenderer({ antialias: MSAA, powerPreference: 'high-performance' });
 // resolution: desktops up to 2x pixel density, phones at most 1.25x (a phone at 2-3x would shade 3-6x more pixels than
 // needed). While you drag / orbit, RES.scale adapts below that when the frame rate drops; when still: full sharpness.
 const BASE_PR = Math.min(devicePixelRatio, isPhone ? 1.25 : 2);

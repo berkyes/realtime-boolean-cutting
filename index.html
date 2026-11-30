@@ -23,7 +23,7 @@
     #modes .lbl { padding-top: 4px; }
     /* cutter shape picker + size: under the top-right buttons (same glass box as Cloth_Sim's animation box) */
     #shapes { position: fixed; right: 6px; top: 40px; display: flex; flex-direction: column; gap: 6px; padding: 6px 8px; border-radius: 8px;
-      background: #12182acc; color: #e8ecf5; font: 12px/1.35 system-ui, sans-serif; backdrop-filter: blur(6px); box-shadow: 0 4px 16px #0006; z-index: 6; }
+      background: #12182ae8; color: #e8ecf5; font: 12px/1.35 system-ui, sans-serif; box-shadow: 0 4px 16px #0006; z-index: 6; }
     #shapes .row { display: flex; align-items: center; gap: 4px; }
     #shapes .size input { flex: 1; accent-color: #ffd34d; }
     #shapes .val { width: 40px; text-align: right; font-variant-numeric: tabular-nums; opacity: .9; }
@@ -45,8 +45,8 @@
     /* settings panel (same look as Cloth_Sim) */
     /* as tall as its contents, at most the window height (then it scrolls) */
     .ms-panel { position: fixed; left: 10px; top: 10px; max-height: calc(100vh - 20px); width: 340px; max-width: calc(100vw - 20px); box-sizing: border-box; overflow-y: auto; display: none; flex-direction: column; gap: 8px;
-      padding: 10px; border-radius: 10px; background: #12182acc; color: #e8ecf5; font: 12px/1.35 system-ui, sans-serif;
-      backdrop-filter: blur(6px); box-shadow: 0 6px 24px #0008; z-index: 5; }
+      padding: 10px; border-radius: 10px; background: #12182ae8; color: #e8ecf5; font: 12px/1.35 system-ui, sans-serif;
+      box-shadow: 0 6px 24px #0008; z-index: 5; }
     .ms-panel.docked, .ms-panel.open { display: flex; }
     /* not docked (phones / tablets): the panel opens right under the top-right box (--panel-top is set in main.js) */
     .ms-panel.open:not(.docked) { top: var(--panel-top, 44px); max-height: calc(100vh - var(--panel-top, 44px) - 10px); }
